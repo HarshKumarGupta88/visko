@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "578747574476",
+    "project_id": "visko-5fefe",
+    "storage_bucket": "visko-5fefe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578747574476:android:b56384dc500ce3b4bdba69",
+        "android_client_info": {
+          "package_name": "com.example.visko"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG7GGDxGzkenIThu48XcuDWEaHbsO16VY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
